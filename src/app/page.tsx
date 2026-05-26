@@ -127,7 +127,7 @@ export default function Home() {
       <div className="hero flex flex-col lg:flex-row items-center justify-center w-full min-h-screen gap-12 lg:gap-0 pt-20!">
         <Image
           src="/img/hero.jpg"
-          alt="Logo"
+          alt="Toscano Costamagna & Asociados - Estudio Jurídico"
           className="w-full sm:w-5/6 lg:w-1/2 h-full object-contain "
           width={600}
           height={400}
